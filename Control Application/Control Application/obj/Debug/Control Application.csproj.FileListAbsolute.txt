@@ -1,0 +1,9 @@
+C:\Users\M.H.Najafi\Desktop\hadiZadeh\Program\Control Application\Control Application\bin\Debug\Control Application.exe
+C:\Users\M.H.Najafi\Desktop\hadiZadeh\Program\Control Application\Control Application\bin\Debug\Control Application.pdb
+C:\Users\M.H.Najafi\Desktop\hadiZadeh\Program\Control Application\Control Application\obj\Debug\Control Application.csprojAssemblyReference.cache
+C:\Users\M.H.Najafi\Desktop\hadiZadeh\Program\Control Application\Control Application\obj\Debug\Control_Application.Form1.resources
+C:\Users\M.H.Najafi\Desktop\hadiZadeh\Program\Control Application\Control Application\obj\Debug\Control_Application.Properties.Resources.resources
+C:\Users\M.H.Najafi\Desktop\hadiZadeh\Program\Control Application\Control Application\obj\Debug\Control Application.csproj.GenerateResource.cache
+C:\Users\M.H.Najafi\Desktop\hadiZadeh\Program\Control Application\Control Application\obj\Debug\Control Application.csproj.CoreCompileInputs.cache
+C:\Users\M.H.Najafi\Desktop\hadiZadeh\Program\Control Application\Control Application\obj\Debug\Control Application.exe
+C:\Users\M.H.Najafi\Desktop\hadiZadeh\Program\Control Application\Control Application\obj\Debug\Control Application.pdb
